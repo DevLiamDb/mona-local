@@ -42,7 +42,7 @@
 
 ---
 
-> I built Mona to show web designers what a first-time visitor sees: it opens your page in a test Chrome, then runs AI models **on your own PC** to predict gaze, estimate the brain's reaction and score readability, with nothing uploaded. The code and the models are in this [GitHub repository](https://github.com/LiamLitle/mona-local), and I explain the method and share the measurements on [mona.devliam.com](https://mona.devliam.com).
+> I built Mona to show web designers what a first-time visitor sees: it opens your page in a test Chrome, then runs AI models **on your own PC** to predict gaze, estimate the brain's reaction and score readability, with nothing uploaded. The code and the models are in this [GitHub repository](https://github.com/DevLiamDb/mona-local), and I explain the method and share the measurements on [mona.devliam.com](https://mona.devliam.com).
 
 <div align="center">
 <table>
@@ -132,7 +132,7 @@ Mona is not right about everything. The brain model comes from a single subject:
 >
 > Tested on **Windows 11** and **Ubuntu** (WSL). macOS is not tested yet.
 
-[Download the ZIP](https://github.com/LiamLitle/mona-local/archive/refs/heads/main.zip) or clone the repository, then:
+[Download the ZIP](https://github.com/DevLiamDb/mona-local/archive/refs/heads/main.zip) or clone the repository, then:
 
 | | |
 |---|---|

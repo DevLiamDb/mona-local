@@ -42,7 +42,7 @@
 
 ---
 
-> J'ai créé Mona pour montrer aux designers web ce que voit un nouveau visiteur : elle ouvre ta page dans un Chrome de test, puis lance des modèles d'IA **sur ton propre PC** pour deviner le regard, estimer la réaction du cerveau et noter la lisibilité, sans rien envoyer. Le code et les modèles sont dans ce [dépôt GitHub](https://github.com/LiamLitle/mona-local), et j'explique la méthode et publie mes mesures sur [mona.devliam.com](https://mona.devliam.com).
+> J'ai créé Mona pour montrer aux designers web ce que voit un nouveau visiteur : elle ouvre ta page dans un Chrome de test, puis lance des modèles d'IA **sur ton propre PC** pour deviner le regard, estimer la réaction du cerveau et noter la lisibilité, sans rien envoyer. Le code et les modèles sont dans ce [dépôt GitHub](https://github.com/DevLiamDb/mona-local), et j'explique la méthode et publie mes mesures sur [mona.devliam.com](https://mona.devliam.com).
 
 <div align="center">
 <table>
@@ -133,7 +133,7 @@ Mona n'a pas toujours raison. Le modèle du cerveau vient d'un seul sujet : une 
 >
 > Testé sur **Windows 11** et **Ubuntu** (WSL). macOS n'est pas encore testé.
 
-[Télécharge le ZIP](https://github.com/LiamLitle/mona-local/archive/refs/heads/main.zip) ou clone le dépôt, puis :
+[Télécharge le ZIP](https://github.com/DevLiamDb/mona-local/archive/refs/heads/main.zip) ou clone le dépôt, puis :
 
 | | |
 |---|---|
